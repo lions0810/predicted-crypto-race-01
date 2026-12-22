@@ -1,0 +1,12 @@
+# secrets & local state — never commit
+.env
+.env.*
+*.key
+state.json
+.predicted/
+node_modules/
+
+# runtime artifacts
+*.log
+*.tmp-*
+.DS_Store
